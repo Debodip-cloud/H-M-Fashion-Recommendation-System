@@ -1,0 +1,7 @@
+streamlit
+pandas
+numpy
+scikit-learnstreamlit
+pandas
+numpy
+scikit-learn
